@@ -1,0 +1,5 @@
+{
+ "schema": "cain42.rvp.verification.v1",
+ "exit": 0,
+ "output": "FDC OK: 5 members, 4 supported, 1 preserved negative"
+}

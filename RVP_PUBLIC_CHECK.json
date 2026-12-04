@@ -1,0 +1,148 @@
+{
+ "schema": "cain42.nfc.public_check.v1",
+ "checks": 28,
+ "passed": 27,
+ "failed": 1,
+ "results": [
+  {
+   "check": "https://cainstudio.online/rvp.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online/rvp-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "846 AWAITING_EXTERNAL_REVIEWER"
+  },
+  {
+   "check": "https://cainstudio.online block in top stack",
+   "ok": false,
+   "detail": "rank=43 [('pri', '841'), ('gbx', '834'), ('gmc', '826'), ('prm', '824'), ('gma', '822'), ('reg', '816')]"
+  },
+  {
+   "check": "https://cainstudio.online claim C-RVP",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/rvp.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/rvp-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "846 AWAITING_EXTERNAL_REVIEWER"
+  },
+  {
+   "check": "https://mcpgate.online block in top stack",
+   "ok": true,
+   "detail": "rank=0 [('rvp', '846'), ('ebq', '817'), ('reg', '816'), ('nfc', '811'), ('tct', '786'), ('pri', '841')]"
+  },
+  {
+   "check": "https://mcpgate.online claim C-RVP",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/rvp.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/rvp-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click snapshot seal/verdict",
+   "ok": true,
+   "detail": "846 AWAITING_EXTERNAL_REVIEWER"
+  },
+  {
+   "check": "https://clawx.click block in top stack",
+   "ok": true,
+   "detail": "rank=0 [('rvp', '846'), ('gmx', '832'), ('ebq', '817'), ('reg', '816'), ('nfc', '811'), ('prc', '805')]"
+  },
+  {
+   "check": "https://clawx.click claim C-RVP",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf/rvp.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf/rvp-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf snapshot seal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf homepage block",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
