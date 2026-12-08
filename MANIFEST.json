@@ -2,7 +2,6 @@
  "schema": "cain42.study.manifest.v1",
  "study": "rvp",
  "files": {
-  "verify_rvp_offline.py": "9e09c2eb306e1790499e8bcc1d088969cc5518ce960da5a9e2ab4f1bf32817de",
   "rvp-snapshot.json": "e1561d31a8c39dde6bf03d9e42b89010e0978c52020c3ecf640149c6fffd84c2",
   "RVP_STATUS.json": "222378a48f6a876614f2413923e6c96b5204e11a82a217ba8cf7ad641821524d",
   "verify_packet.py": "9a83637f9b05fa73b65ffb405e092be3c5594a9be99f3d877c9aca9baa50bce4",
@@ -247,5 +246,5 @@
   "docket/FDC_SEAL_SNAPSHOT.json": "2e9d3bc50fe3e4284d0c7ce12d803c843bf420ff1b09111a42659c161491ba92",
   "docket/MERKLE_ROOT.txt": "c2cc119c441c0dc6ea171197ba8d2d5cd46731cde6285fbdede10e501c84b2a2"
  },
- "count": 244
+ "count": 243
 }
